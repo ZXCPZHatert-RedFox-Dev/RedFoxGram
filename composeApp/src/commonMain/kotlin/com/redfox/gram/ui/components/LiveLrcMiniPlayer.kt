@@ -36,7 +36,7 @@ fun LiveLrcMiniPlayer(
     Surface(
         shape = RoundedCornerShape(22.dp),
         color = MaterialTheme.colorScheme.secondaryContainer,
-        shadowElevation = 4.dp,
+        shadowElevation = 0.dp,
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 6.dp)
