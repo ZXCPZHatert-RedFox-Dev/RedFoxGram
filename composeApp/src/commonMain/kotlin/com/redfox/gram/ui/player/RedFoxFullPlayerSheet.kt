@@ -81,7 +81,7 @@ contentDescription = null,
 contentScale = ContentScale.Crop,
 modifier = Modifier
 .fillMaxSize()
-.blur(64.dp)
+.blur(18.dp)
 )
 Box(
 modifier = Modifier

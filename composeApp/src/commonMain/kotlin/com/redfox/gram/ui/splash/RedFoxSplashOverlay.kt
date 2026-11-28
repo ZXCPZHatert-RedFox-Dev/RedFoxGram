@@ -107,7 +107,7 @@ fun RedFoxSplashOverlay(
 
                         val petals = if (style == LaunchAnimationStyle.GLASS_MORPH) 8 else 12
                         val flowerPath = Path()
-                        val steps = 180
+                        val steps = 64
                         for (i in 0..steps) {
                             val angle = (2.0 * PI * i) / steps
                             val wave = sin(angle * petals) * (baseR * 0.11f)
