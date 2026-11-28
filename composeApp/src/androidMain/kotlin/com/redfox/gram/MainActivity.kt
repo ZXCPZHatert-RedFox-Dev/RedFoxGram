@@ -11,7 +11,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val appFilesPath = filesDir.absolutePath
-        RedFoxTdEngine.start(dbDirectory = "$appFilesPath/redfox_tdlib")
         setContent {
             App(androidFilesDir = appFilesPath)
         }
