@@ -114,7 +114,7 @@ object RedFoxProxyManager {
                 selectNode(best.id)
             } else {
                 // Авто-старт встроенного Xray-обхода при самом первом открытии приложения без настроек
-                toggleTgWsProxy(true)
+                // disabled auto-start on boot to prevent TDLib lock
             }
         }
     }
